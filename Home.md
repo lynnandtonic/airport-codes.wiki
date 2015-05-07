@@ -1,0 +1,5 @@
+Welcome to the airport-codes wiki!
+
+Duluth International Airport (IATA: DLH, ICAO: KDLH, FAA LID: DLH) is a city-owned, public-use, joint civil-military airport located five nautical miles (9 km) northwest of the central business district of Duluth, a city in Saint Louis County, Minnesota, United States.[2] It serves the Twin Ports area including Superior, Wisconsin. It is mostly used for general aviation but is also served by three commercial airlines. Overall, it is the third busiest airport in Minnesota, behind Minneapolis–St. Paul International Airport and Rochester International Airport. However, it is the second busiest commercial passenger airport in Minnesota, behind only Minneapolis–St. Paul International Airport.[3]
+
+The Minnesota Air National Guard's 148th Fighter Wing, equipped with F-16C Fighting Falcons, is based at Duluth Air National Guard Base.
