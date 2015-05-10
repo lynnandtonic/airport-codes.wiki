@@ -1,0 +1,1 @@
+It is a small international airport that hosts mainly inter-Caribbean flights. The airport, which was a hub for Aero Virgin Islands in the 1970s and 1980s, has the capability to receive jets up to the size of the Boeing 747s. In 1996, Alexander Hamilton International Airport was renamed Henry E. Rohlsen Airport.
