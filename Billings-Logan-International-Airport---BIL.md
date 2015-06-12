@@ -1,0 +1,5 @@
+Billings Logan International Airport (IATA: BIL, ICAO: KBIL, FAA LID: BIL) is two miles northwest of downtown Billings, in Yellowstone County, Montana. It is the second largest airport in Montana, having been surpassed by Bozeman in both number of gates as well as annual enplanements in recent years, and is owned by the city of Billings. The airport is on top of the Rims, a 500-foot (150 m) cliff overlooking the downtown core.
+
+The National Plan of Integrated Airport Systems for 2011–2015 categorized it as a primary commercial service airport (more than 10,000 enplanements per year). Federal Aviation Administration records say the airport had 387,368 passenger boardings (enplanements) in calendar year 2013, 388,329 in 2010 and 397,073 in 2009.
+
+Billings Logan International Airport has scheduled non-stop flights to several airline hubs. Billings is a hub for Cape Air which has non-stop flights to Montana cities Glasgow, Glendive, Havre, Sidney and Wolf Point.
