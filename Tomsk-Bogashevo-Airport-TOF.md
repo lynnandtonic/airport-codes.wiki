@@ -1,0 +1,3 @@
+Tomsk Bogashevo Airport (Russian: Аэропорт Богашёво) (IATA: TOF, ICAO: UNTT) is an airport that serves Tomsk, Russia. It is located near the Bogashevo village of the Tomsk raion of Tomsk Oblast.
+
+The airport opened in November 1967 and replaced another airport within the Kashtak district in the city of Tomsk. The Kashtak site was rebuilt with multistory apartment buildings and turned into a bedroom community of Tomsk.
