@@ -1,0 +1,1 @@
+University of Illinois Willard Airport (IATA: CMI, ICAO: KCMI, FAA LID: CMI) is south of Savoy in Tolono Township, Champaign County, Illinois. It is owned and operated by the University of Illinois at Urbana-Champaign and is named for former University of Illinois president Arthur Cutts Willard.
