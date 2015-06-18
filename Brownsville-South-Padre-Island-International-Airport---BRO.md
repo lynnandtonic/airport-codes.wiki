@@ -1,0 +1,7 @@
+Brownsville/South Padre Island International Airport (IATA: BRO, ICAO: KBRO, FAA LID: BRO) is a city owned, public use airport located four nautical miles (7 km) east of the central business district of Brownsville, a city in Cameron County, Texas, United States.
+
+The airport is served by two commercial airlines, six air taxis and offers three fixed base operations (FBOs) for general aviation. It is a convenient airport for flying into the Rio Grande Valley and northern Mexico. Most cities in the Rio Grande Valley are accessible from BRO by automobile within 30–60 minutes via the US 77, US 83, Interstate 69E and Interstate 2 freeway routes. It is also the closest commercial airport to South Padre Island.
+
+This airport included in the National Plan of Integrated Airport Systems for 2011–2015, which categorized it as a primary commercial service facility. As per Federal Aviation Administration records, the airport had 82,723 passenger boardings (enplanements) in calendar year 2008, 80,350 enplanements in 2009, and 84,401 in 2010.
+
+The National Weather Service forecast office for deep south Texas is located on the airport grounds. The airport currently has scheduled nonstop passenger flights to two destinations in Texas: Dallas/Ft. Worth (DFW) and Houston (IAH). A new nonstop route to Las Vegas has also been announced with scheduled service to commence in June, 2015.
