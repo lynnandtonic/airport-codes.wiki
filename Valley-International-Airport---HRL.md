@@ -1,3 +1,3 @@
 Valley International Airport (IATA: HRL, ICAO: KHRL, FAA LID: HRL) (Rio Grande Valley International Airport) is a city owned airport three miles northeast of Harlingen, in Cameron County, Texas. It is the second busiest airport in the Rio Grande Valley by passenger count.
 
-The National Plan of Integrated Airport Systems for 2011–2015 categorized it as a primary commercial service airport. Federal Aviation Administration records say the airport had 417,557 passenger boardings (enplanements) in calendar year 2008, 367,269 in 2009 and 373,438 in 2010.[4]
+The National Plan of Integrated Airport Systems for 2011–2015 categorized it as a primary commercial service airport. Federal Aviation Administration records say the airport had 417,557 passenger boardings (enplanements) in calendar year 2008, 367,269 in 2009 and 373,438 in 2010.
